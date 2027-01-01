@@ -1,0 +1,4 @@
+devices.json
+devices.tmp
+__pycache__/
+*.pyc
